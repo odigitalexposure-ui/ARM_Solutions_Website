@@ -188,6 +188,8 @@ function Index() {
     setSelectedGalleryIndex((current) =>
       current === null ? null : (current + 1) % gallery.length,
     );
+  const selectedGalleryItem =
+    selectedGalleryIndex !== null ? gallery[selectedGalleryIndex] : undefined;
 
   return (
     <div id="home" className="min-h-screen bg-background">
@@ -509,7 +511,7 @@ function Index() {
         </div>
       </section>
 
-      {selectedGalleryIndex !== null ? (
+      {selectedGalleryItem ? (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4">
           <div className="relative mx-auto w-full max-w-5xl overflow-hidden rounded-3xl bg-white shadow-2xl">
             <button
@@ -526,12 +528,12 @@ function Index() {
                 <p className="mt-2 text-sm text-slate-300">Use the controls to move between images.</p>
               </div>
               <img
-                src={gallery[selectedGalleryIndex].src}
-                alt={gallery[selectedGalleryIndex].alt}
+                src={selectedGalleryItem.src}
+                alt={selectedGalleryItem.alt}
                 className="mx-auto h-[60vh] max-h-[720px] w-full rounded-3xl object-contain"
               />
               <p className="mt-4 text-center text-sm text-slate-200">
-                {gallery[selectedGalleryIndex].alt}
+                {selectedGalleryItem.alt}
               </p>
               <div className="absolute inset-x-0 top-1/2 flex items-center justify-between px-4">
                 <button
