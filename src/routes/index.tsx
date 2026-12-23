@@ -17,6 +17,7 @@ import gallery5Asset from "@/assets/gallery-5.png";
 import gallery6Asset from "@/assets/gallery-6.png";
 import gallery7Asset from "@/assets/gallery-7.png";
 import gallery8Asset from "@/assets/gallery-8.png";
+import gallery9Asset from "@/assets/gallery-9.jpeg";
 import logoAsset from "@/assets/logo.png";
 import testimonialRightAsset from "@/assets/testimonial-right.png";
 import whyUsAsset from "@/assets/why-us.png";
@@ -105,6 +106,7 @@ const gallery = [
   { src: gallery6Asset, alt: "Technician performing high-pressure tank cleaning" },
   { src: gallery7Asset, alt: "Water tank cleaning finished with sparkling result" },
   { src: gallery8Asset, alt: "Clean water tank inspection by staff" },
+  { src: gallery9Asset, alt: "Team performing water tank dewatering and maintenance" },
 ];
 
 const testimonials = [
